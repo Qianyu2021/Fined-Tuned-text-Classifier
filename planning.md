@@ -56,3 +56,9 @@ One honest constraint to build into your success definition upfront: given that 
 
 ## Failure analysis: Plan to give your list of wrong predictions to an AI tool and ask it to identify patterns before you write up your evaluation. Note what you'll look for and how you'll verify the patterns yourself.
 
+
+Dataset: 228 posts
+
+signal: 48 (21.1%) ✓
+noise: 32 (14.0%) ✓
+claim: 147 (64.5%) ✓
